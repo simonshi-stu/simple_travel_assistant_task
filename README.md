@@ -1,3 +1,5 @@
+> **已并入 agent-evolution**：这个仓库的代码和提交历史已合并到 [simonshi-stu/agent-evolution](https://github.com/simonshi-stu/agent-evolution)（`02-travel-agent/` 目录），后续修改只在那里进行。
+
 # Hello-Agents - Simple Travel Assistant 示例
 
 这是 [Datawhale Hello-Agents](https://github.com/datawhalechina/Hello-Agents)
